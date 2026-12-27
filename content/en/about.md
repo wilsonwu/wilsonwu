@@ -1,5 +1,7 @@
 ---
 title: "About the Author"
+layout: about
+contactLabel: "Connect"
 hidemeta: true
 disableShare: true
 comments: false
@@ -7,21 +9,20 @@ aliases:
     - /en/about/
 ---
 
-## Wilson Wu
+Wilson Wu is a software engineering leader with nearly 20 years of experience in cloud-native enterprise solutions and AI applications for business.
 
-Wilson Wu is a software engineering leader with nearly 20 years of experience in Cloud Native Enterprise Solutions and AI Business Applications, specializing in Containers, Microservices, DevOps, AI, and R&D team management.
-
-He is a maintainer and member of top open source projects including Kubernetes, Istio, Contour, ArgoCD, and vLLM; a former Microsoft Evangelist and Philips Architect. Wilson is now focused on engineering management, leading AI/ML and LLM teams, specializing in AI Infra/AIOps, LLM Inference, and AI Gateway architectures.
-
-## Connect
-
-- LinkedIn: [linkedin.com/in/iwilsonwu](https://www.linkedin.com/in/iwilsonwu/)
-- GitHub: [github.com/wilsonwu](https://github.com/wilsonwu)
-- Website: [wilsonwu.me](https://wilsonwu.me/)
+He leads teams working on machine learning and large language models. Previously, he was a technical evangelist at **Microsoft** and a software architect at **Philips**.
 
 ## Focus Areas
 
-- Cloud native enterprise solutions and AI business applications
-- Containers, microservices, DevOps, and R&D team management
-- AI Infra/AIOps, LLM inference, and AI Gateway architectures
-- Open source projects including Kubernetes, Istio, Contour, ArgoCD, and vLLM
+AI infrastructure
+: LLM inference, AI gateway architecture and AIOps
+
+Cloud native
+: Containers and microservices for enterprise applications
+
+Engineering
+: R&D team management and DevOps practices
+
+Open source
+: Maintainer and contributor across projects including Kubernetes, Istio, Contour, Argo CD and vLLM

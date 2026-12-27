@@ -1,0 +1,28 @@
+{{- define "main" }}
+<article class="post-single about">
+  <header class="about-header">
+    <img src="{{ site.Params.assets.apple_touch_icon | relURL }}" width="112" height="112" alt="">
+    <div class="about-identity">
+      <p>{{ .Title }}</p>
+      <h1 id="{{ site.Title | anchorize }}">{{ site.Title }}</h1>
+    </div>
+    <nav class="about-links" id="{{ .Params.contactLabel | anchorize }}" aria-label="{{ .Params.contactLabel }}">
+      <a href="https://www.linkedin.com/in/iwilsonwu/">
+        {{ partial "svg.html" (dict "name" "linkedin") }} LinkedIn
+      </a>
+      <a href="https://github.com/wilsonwu">
+        {{ partial "svg.html" (dict "name" "github") }} GitHub
+      </a>
+      <a href="{{ site.Home.RelPermalink }}">
+        <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="10"/>
+          <ellipse cx="12" cy="12" rx="4" ry="10"/>
+          <path d="M2 12h20"/>
+        </svg>
+        wilsonwu.me
+      </a>
+    </nav>
+  </header>
+  <div class="about-body">{{ .Content }}</div>
+</article>
+{{- end }}

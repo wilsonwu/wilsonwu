@@ -1,0 +1,125 @@
+.about-header {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    column-gap: 26px;
+    margin: 32px 0;
+}
+
+.about-header img {
+    grid-row: span 2;
+    border-radius: 16px;
+    box-shadow: 0 0 0 1px var(--border);
+}
+
+.about-identity p {
+    color: var(--secondary);
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+}
+
+.about-identity h1 {
+    font-size: clamp(32px, 6vw, 44px);
+    letter-spacing: -0.035em;
+}
+
+.about-links {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 22px;
+}
+
+.about-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 40px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.about-links svg {
+    width: 18px;
+    height: 18px;
+}
+
+.about-links a:hover,
+.about-links a:focus-visible {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.about-body {
+    color: var(--content);
+    line-height: 1.7;
+    text-wrap: balance;
+}
+
+.about-body p + p {
+    margin-top: 1em;
+}
+
+.about-body h2 {
+    margin: 36px 0 16px;
+    font-size: 24px;
+}
+
+.about-body dl {
+    display: grid;
+    grid-template-columns: max-content 1fr;
+    margin: 0 0 var(--gap);
+    font-size: 17px;
+    line-height: 1.55;
+}
+
+.about-body dt,
+.about-body dd {
+    margin: 0;
+    padding-block: 16px;
+    border-top: 1px solid var(--border);
+}
+
+.about-body dt {
+    padding-inline-end: 36px;
+    color: var(--primary);
+    font-weight: 600;
+}
+
+@media (max-width: 560px) {
+    .about-header {
+        gap: 12px 18px;
+        margin: 14px 0 20px;
+    }
+
+    .about-header img {
+        grid-row: auto;
+        width: 80px;
+        height: 80px;
+    }
+
+    .about-links {
+        grid-column: 1 / -1;
+        column-gap: 12px;
+    }
+
+    .about-links a {
+        gap: 4px;
+        min-height: 44px;
+        font-size: clamp(14px, 4vw, 16px);
+    }
+
+    .about-body dl {
+        display: block;
+    }
+
+    .about-body dt {
+        padding-bottom: 4px;
+    }
+
+    .about-body dd {
+        padding-top: 0;
+        border: 0;
+    }
+}
